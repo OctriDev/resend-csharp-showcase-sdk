@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OctridevResend/OctridevResend.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OctridevResend.Tests/OctridevResend.Tests.csproj" />
+  </Folder>
+</Solution>
